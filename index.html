@@ -203,10 +203,19 @@
     border: 1px solid var(--border);
     padding: 20px 24px;
   }
-  .search-widget-wrapper hospitable-direct-mps {
-    display: block;
-    width: 100%;
+  .avail-label {
+    text-align: center; font-size: 12px; letter-spacing: 2.5px;
+    text-transform: uppercase; color: var(--text-light); margin-bottom: 14px;
   }
+  .avail-btn-row { display: flex; gap: 16px; }
+  .avail-btn {
+    flex: 1; display: block; text-align: center; padding: 18px 24px;
+    background: var(--navy); color: white; text-decoration: none;
+    font-size: 13px; letter-spacing: 2px; text-transform: uppercase;
+    font-weight: 500; border: 2px solid var(--navy); transition: all 0.3s;
+  }
+  .avail-btn:hover { background: white; color: var(--navy); }
+  #book-direct { scroll-margin-top: 90px; }
 
   /* ─── INTRO SECTION ─── */
   .intro {
@@ -658,6 +667,7 @@
     .hero-content { left: 24px; right: 24px; bottom: 15%; }
     .hero-title { font-size: 40px; }
     .search-widget-wrapper { margin: 0 20px; transform: translateY(-30px); padding: 16px; }
+  .avail-btn-row { flex-direction: column; gap: 10px; }
     .property-showcase .section-header { padding: 0 24px; }
     .property-detail { padding: 40px 24px; }
     .property-detail h3 { font-size: 30px; }
@@ -720,10 +730,13 @@
   </div>
 </section>
 
-<!-- Hospitable Search Widget -->
-<div class="search-widget-wrapper" id="booking">
-  <script src="https://hospitable.b-cdn.net/direct-property-search-widget/hospitable-search-widget.prod.js"></script>
-  <hospitable-direct-mps type="internal" force-enable="true" identifier="60158a60" results-url="/suite-escape-site/search/"></hospitable-direct-mps>
+<!-- Availability buttons: jump to each home's live calendar -->
+<div class="search-widget-wrapper avail-wrapper" id="booking">
+  <div class="avail-label">Check Availability</div>
+  <div class="avail-btn-row">
+    <a href="#book-direct" class="avail-btn" onclick="switchProperty(0)">Check Oak Island Dates</a>
+    <a href="#book-direct" class="avail-btn" onclick="switchProperty(1)">Check Murrells Inlet Dates</a>
+  </div>
 </div>
 
 <!-- Trust Bar -->
