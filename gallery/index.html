@@ -305,6 +305,13 @@
     .photo-grid { grid-template-columns: 1fr; }
     .photo-grid .photo-item.featured { grid-column: span 1; }
   }
+  /* ─── NAV FIT ─── */
+  .nav-logo, .nav-cta { white-space: nowrap; }
+  @media (max-width: 1200px) and (min-width: 769px) {
+    nav { padding: 0 32px; }
+    .nav-links { gap: 22px; }
+    .nav-logo { font-size: 24px; }
+  }
 </style>
 </head>
 <body>
