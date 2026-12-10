@@ -168,3 +168,11 @@
     .gallery-cta { padding: 40px 24px; }
     footer { grid-template-columns: 1fr; padding: 40px 24px; }
   }
+
+  /* ─── NAV FIT ─── */
+  .nav-logo, .nav-cta { white-space: nowrap; }
+  @media (max-width: 1200px) and (min-width: 769px) {
+    nav { padding: 0 32px; }
+    .nav-links { gap: 22px; }
+    .nav-logo { font-size: 24px; }
+  }
