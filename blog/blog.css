@@ -176,3 +176,7 @@
     .nav-links { gap: 22px; }
     .nav-logo { font-size: 24px; }
   }
+
+  /* ─── GUEST QUOTES ─── */
+  article.post blockquote { margin: 8px 0 28px; padding: 6px 0 6px 24px; border-left: 3px solid var(--gold-accent); }
+  article.post blockquote p { font-family: var(--heading); font-size: 22px; font-style: italic; color: var(--navy); line-height: 1.5; margin-bottom: 14px; }
