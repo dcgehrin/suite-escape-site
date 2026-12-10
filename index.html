@@ -698,6 +698,7 @@
     <li><a href="#properties">Properties</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="./gallery/">Gallery</a></li>
+    <li><a href="./blog/">Blog</a></li>
     <li><a href="#reviews">Reviews</a></li>
     <li><a href="#contact">Contact</a></li>
     <li><a href="#booking" class="nav-cta">Book Now</a></li>
@@ -931,7 +932,7 @@
     <h4>Info</h4>
     <ul>
       <li><a href="#">About Us</a></li>
-      <li><a href="#">Local Guide</a></li>
+      <li><a href="./blog/">Local Guide</a></li>
       <li><a href="#">FAQs</a></li>
       <li><a href="#">House Rules</a></li>
     </ul>
@@ -1194,5 +1195,16 @@
   })();
 </script>
 
+<script>
+  // Open the Murrells Inlet calendar when a link points to #book-mi
+  function openMurrellsCalendar() {
+    if (location.hash === '#book-mi') {
+      switchProperty(1);
+      document.getElementById('book-direct').scrollIntoView();
+    }
+  }
+  window.addEventListener('load', openMurrellsCalendar);
+  window.addEventListener('hashchange', openMurrellsCalendar);
+</script>
 </body>
 </html>
